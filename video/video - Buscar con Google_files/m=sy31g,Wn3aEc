@@ -1,0 +1,9 @@
+loaded_h_0(function(_){var window=this;
+_.PZf=_.y("Wn3aEc",[]);
+_.v("Wn3aEc");
+var RZf;RZf=function(a){if((0,_.IWf)(a))return a;if((0,_.Vqd)(a)){let c,d;a=(c=a.Da())==null?void 0:(d=c.Aa())==null?void 0:d.getExtension(_.KP);if(!a)return null}let b;return a.getType()===1?(b=a.getImage())!=null?b:null:null};
+_.SZf=class extends _.yi{static Sa(){return{Cf:{qFb:_.QP}}}constructor(a){super();this.oa=a.Cf.qFb;this.Aa=_.Af();this.Ba=_.Af();this.results=new Map;a:{if(this.getData("vnora").Nb()){a=_.vm("WA6vPb",this.V$());if(a.length===1){a=Number(_.gg(a[0],"count"));break a}a=_.vm("LgL7He",this.V$());if(a.length===1){a=Number(_.gg(a[0],"count"));break a}}a=_.Cd(this.getData("count"),-1)}this.Ca=a}bda(){if(this.Ca<0){const a=this.oa?_.n(this.oa,_.uK,2):null;return a?_.Cg(a.ew()):_.Cg([])}return this.Aa.promise}ew(){return this.bda().then(a=>
+a.map(RZf).filter(b=>b!=null))}HEc(){return this.Ba.promise}dee(){return this.HEc().then(a=>{const b=new Map;for(const [c,d]of a){a=c;const e=RZf(d);e&&b.set(a,e)}return b})}HD(a,b){b&&_.QZf(b)&&this.results.set(a,b);if(--this.Ca===0){this.Aa.resolve(Array.from(this.results.entries()).sort((c,d)=>_.tJa(c[0],d[0])).map(c=>c[1]));a=new Map;for(const [c,d]of this.results.entries()){b=c;const e=d;e&&a.set(b,e)}this.Ba.resolve(a)}}};_.Tr(_.PZf,_.SZf);
+_.w();
+});
+// Google Inc.
